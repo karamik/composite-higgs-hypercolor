@@ -314,7 +314,7 @@ MIT License – free for academic and commercial use, with proper attribution.
 
 ---
 
-**Author:** [AlexeyTerentev/TotalprotocolGroup]  
+**Author:** [TotalprotocolGroup]  
 **Contact:** [totalprotocol@proton.me]  
 **Last updated:** 2026-06-23
 ```
